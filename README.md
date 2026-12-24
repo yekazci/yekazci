@@ -8,7 +8,7 @@ Computational biologist (postdoc) working on gene regulation in human disease, c
 - **Reproducible pipelines:** Bash, R and Python on HPC/SLURM; Snakemake; tested wrappers around published tools
 
 ## Contact
-[LinkedIn](linkedin.com/in/yusuf-enes-kazcı-a35a0918b) · [Email](yusuf.e.kazci@gmail.com) · [Google Scholar](https://scholar.google.com/citations?user=XXXX) · [ORCID](https://orcid.org/0000-0002-4610-9920)
+[LinkedIn](https://www.linkedin.com/in/yusuf-enes-kazcı-a35a0918b) · [Email](yusuf.e.kazci@gmail.com) · [Google Scholar](https://scholar.google.com/citations?user=XXXX) · [ORCID](https://orcid.org/0000-0002-4610-9920)
 
 <!---
 yekazci/yekazci is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
