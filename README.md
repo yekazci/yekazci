@@ -1,4 +1,4 @@
-# Yusuf Enes Kazci
+## Yusuf Enes Kazci
 
 Computational biologist (postdoc) working on gene regulation in human disease, currently stroke. I combine single-cell multiomics with sequence-to-function models to infer regulatory networks and test which  motifs and variants matter.
 
